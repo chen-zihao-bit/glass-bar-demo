@@ -1,0 +1,13 @@
+name: glass_bar_demo
+description: Liquid glass floating tab bar reconstructed from cungen snapshot
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter: {sdk: flutter}
+  cupertino_icons: ^1.0.8
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/shaders/liquid_glass.frag
